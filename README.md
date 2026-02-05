@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+I'm Sandra, a computer science student based in Germany.
+
+My main tech stack is html, css, javascript. My favorite tools are figma and notion.
+Here I build ideas that come to my mind. 
+
+Fun facts: 
+- I love traveling.
+- My favorite animals are ducks. 
+- Hobbies: gym, photograph, nature. 
+
 <!--
 **sandraxcode/sandraxcode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
